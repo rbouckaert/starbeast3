@@ -1,4 +1,4 @@
-<package name='starbeast3' version='1.3.1'>
+<package name='starbeast3' version='1.3.2'>
 	<depends on='BEAST.base' atleast='2.8.0'/>
 	<depends on='BEAST.app' atleast='2.8.0'/>
 	<depends on='ORC' atleast='1.3.1'/>
@@ -11,9 +11,6 @@
     </service>
 
 
-    <service type="beastfx.app.beauti.PriorProvider">
-        <provider classname="starbeast3.app.beauti.MRCAPriorProviderSB3"/>
-    </service>
 
     <service type="beast.base.core.BEASTInterface">
         <provider classname="starbeast3.app.beauti.StarBeastAlignmentProvider3"/>
@@ -29,7 +26,6 @@
         <provider classname="starbeast3.math.distributions.GeneralisedEpochBranchRatePrior"/>
 	    <provider classname="starbeast3.tree.StarBeast3TaxonSet"/>
         <provider classname="starbeast3.evolution.speciation.GeneTreeForSpeciesTreeDistribution"/>
-        <provider classname="starbeast3.math.distributions.MRCAPriorSB3"/>
         <provider classname="starbeast3.operators.AVMNCubeOperator"/>
         <provider classname="starbeast3.operators.ConstantDistanceOperatorSpeciesTree"/>
         <provider classname="starbeast3.operators.CoordinatedExchangeRates"/>

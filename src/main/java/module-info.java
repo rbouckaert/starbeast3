@@ -34,7 +34,6 @@ open module starbeast3 {
         starbeast3.evolution.substitutionmodel.LewisMK,
         starbeast3.tree.StarBeast3TaxonSet,
         starbeast3.evolution.speciation.GeneTreeForSpeciesTreeDistribution,
-        starbeast3.math.distributions.MRCAPriorSB3,
         starbeast3.operators.AVMNCubeOperator,
         starbeast3.operators.ConstantDistanceOperatorSpeciesTree,
         starbeast3.operators.CoordinatedExchangeRates,
@@ -57,13 +56,9 @@ open module starbeast3 {
     
     
     provides beastfx.app.inputeditor.InputEditor with
-    	starbeast3.app.beauti.MRCAPriorInputEditorSB3,
     	starbeast3.app.beauti.StarBeast3ClockInputEditor,
     	starbeast3.app.beauti.StarBeastTipDatesInputEditor;
  
-    provides beastfx.app.beauti.PriorProvider with
-    	starbeast3.app.beauti.MRCAPriorProviderSB3;
-    
     provides beastfx.app.inputeditor.BeautiAlignmentProvider with
     	starbeast3.app.beauti.StarBeastAlignmentProvider3,
     	starbeast3.app.beauti.StarBeast3MorphModelAlignmentProvider;
