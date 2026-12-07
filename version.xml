@@ -7,7 +7,6 @@
     <service type="beastfx.app.inputeditor.InputEditor">
         <provider classname="starbeast3.app.beauti.StarBeast3ClockInputEditor"/>
     	<provider classname="starbeast3.app.beauti.StarBeastTipDatesInputEditor"/>
-        <provider classname="starbeast3.app.beauti.MRCAPriorInputEditorSB3"/>
     </service>
 
 
