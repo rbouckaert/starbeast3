@@ -83,7 +83,7 @@ MutationRatePrior/index/=Priors/MutationRatePrior/
         <!-- JC69 substitution model -->
         <subtemplate id='JC69' class='beast.base.spec.evolution.substitutionmodel.JukesCantor' mainid='JC69.s:$(n)'>
             <![CDATA[
-        <plugin spec='JukesCantor' id='JC69.s:$(n)'/>
+        <plugin spec='beast.base.spec.evolution.substitutionmodel.JukesCantor' id='JC69.s:$(n)'/>
 ]]>
         </subtemplate>
 
